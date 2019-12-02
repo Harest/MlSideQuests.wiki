@@ -4,4 +4,4 @@ Here is a list of maps released which include quests making use of these scripts
 * TBA by Harest  
 
 ## ShootMania  
-* [sbvrooms](https://sm.mania-exchange.com/mapsearch2?trackname=sbvrooms) by SBVille
+* [sbvrooms](https://sm.mania-exchange.com/maps/view/26288) by SBVille
